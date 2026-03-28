@@ -1,0 +1,74 @@
+.shift-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.shift-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.shift-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.shift-form input {
+  padding: 10px;
+  font-size: 1rem;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+}
+
+.shift-form button {
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.shift-form button:hover {
+  background-color: #0056b3;
+}
+
+.shift-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.shift-table th,
+.shift-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.shift-table th {
+  background-color: #f4f4f4;
+}
+
+.shift-table td button {
+  margin: 0 5px;
+  padding: 5px 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+}
+
+.shift-table td .delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.shift-table td .delete-btn:hover {
+  background-color: #b52a3a;
+}
